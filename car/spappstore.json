@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "donaldchi の運勢アプリ",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "Fortune",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "unsin.co.kr の今日の運勢（非公式・韓国語）",
+      "author": "donaldchi",
+      "url": "packages/0x000000E9-0.1.0.zip",
+      "size": 1233814,
+      "sha256": "25ee81fe941d9402e0da1d23d5a4d1e1a2f302a2a5785c9592d759a42395c8f1",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
